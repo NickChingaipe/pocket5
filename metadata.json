@@ -1,0 +1,8 @@
+{
+  "name": "Pocket5 — Goal-Based Savings for Malawi",
+  "description": "Save what you can. Build towards what matters. Flexible goal-based savings in Malawi Kwacha designed for irregular and everyday earnings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
